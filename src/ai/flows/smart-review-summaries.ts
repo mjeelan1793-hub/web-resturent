@@ -21,7 +21,7 @@ export type SummarizeReviewsInput = z.infer<typeof SummarizeReviewsInputSchema>;
 const SummarizeReviewsOutputSchema = z.object({
   summary: z
     .string()
-    .describe('A summary of the customer reviews, highlighting key positive feedback.'),
+    .describe('A one-sentence summary of the key positive feedback from customer reviews.'),
 });
 export type SummarizeReviewsOutput = z.infer<typeof SummarizeReviewsOutputSchema>;
 
@@ -33,11 +33,12 @@ const summarizeReviewsPrompt = ai.definePrompt({
   name: 'summarizeReviewsPrompt',
   input: {schema: SummarizeReviewsInputSchema},
   output: {schema: SummarizeReviewsOutputSchema},
-  prompt: `You are a marketing expert for restaurants. Your job is to summarize customer reviews and identify key positive feedback to showcase on the restaurant's homepage.
+  prompt: `You are a marketing expert for restaurants. Summarize the key positive feedback from the following customer reviews into a single, compelling sentence to showcase on a restaurant's homepage.
 
-Reviews: {{{reviews}}}
+Reviews:
+{{{reviews}}}
 
-Summary:`,
+One-sentence summary:`,
 });
 
 const summarizeReviewsFlow = ai.defineFlow(

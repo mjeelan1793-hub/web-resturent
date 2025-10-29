@@ -10,15 +10,23 @@ export async function ReviewSummarizer({ reviews }: ReviewSummarizerProps) {
   const allReviews = reviews.join("\n\n");
   let summary = "";
   let hasError = false;
-  try {
-    const result = await summarizeReviews({ reviews: allReviews });
-    summary = result.summary;
-  } catch (error) {
-    console.error("Error summarizing reviews:", error);
+
+  if (!process.env.GEMINI_API_KEY || process.env.GEMINI_API_KEY === 'your-google-api-key-here') {
     hasError = true;
     summary =
-      "Could not generate AI summary. Please ensure your Gemini API key is configured correctly.";
+      "The AI review summarizer is not configured. Please add your Gemini API key to the .env file.";
+  } else {
+    try {
+      const result = await summarizeReviews({ reviews: allReviews });
+      summary = result.summary;
+    } catch (error) {
+      console.error("Error summarizing reviews:", error);
+      hasError = true;
+      summary =
+        "Could not generate AI summary. Please ensure your Gemini API key is configured correctly.";
+    }
   }
+
 
   return (
     <Card className={`my-12 ${hasError ? 'bg-destructive/10 border-destructive/20' : 'bg-primary/10 border-primary/20'}`}>
