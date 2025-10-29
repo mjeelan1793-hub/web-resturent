@@ -17,7 +17,7 @@ import {
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 const formSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters."),
@@ -32,6 +32,11 @@ const formSchema = z.object({
 export function ContactForm() {
   const { toast } = useToast();
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [isClient, setIsClient] = useState(false);
+
+  useEffect(() => {
+    setIsClient(true);
+  }, []);
 
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
@@ -40,11 +45,21 @@ export function ContactForm() {
       email: "",
       phone: "",
       partySize: 1,
-      date: new Date().toISOString().split("T")[0],
+      date: "",
       time: "19:00",
       message: "",
     },
   });
+
+  useEffect(() => {
+    if (isClient) {
+      form.reset({
+        ...form.getValues(),
+        date: new Date().toISOString().split("T")[0],
+      });
+    }
+  }, [isClient, form]);
+
 
   async function onSubmit(values: z.infer<typeof formSchema>) {
     setIsSubmitting(true);
@@ -58,7 +73,15 @@ export function ContactForm() {
       description:
         "We've received your request and will confirm shortly. Thank you!",
     });
-    form.reset();
+    form.reset({
+        name: "",
+        email: "",
+        phone: "",
+        partySize: 1,
+        date: new Date().toISOString().split("T")[0],
+        time: "19:00",
+        message: "",
+    });
   }
 
   return (
@@ -156,7 +179,7 @@ export function ContactForm() {
             </FormItem>
           )}
         />
-        <Button type="submit" size="lg" disabled={isSubmitting}>
+        <Button type="submit" size="lg" disabled={isSubmitting || !isClient}>
           {isSubmitting && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
           Send Reservation Request
         </Button>
