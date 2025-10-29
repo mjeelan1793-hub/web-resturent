@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Ambiance of a cozy restaurant",
+      "imageUrl": "https://images.unsplash.com/photo-1538333581680-29dd4752ddf2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxyZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzYxNzA3MTM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "restaurant interior"
+    },
+    {
+      "id": "about-us",
+      "description": "Restaurant interior during daytime",
+      "imageUrl": "https://images.unsplash.com/photo-1538333581680-29dd4752ddf2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxyZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzYxNzA3MTM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "restaurant interior"
+    },
+    {
+      "id": "signature-dish-1",
+      "description": "A delicious pasta dish",
+      "imageUrl": "https://images.unsplash.com/photo-1632778129004-f142ce499b3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwYXN0YSUyMGRpc2h8ZW58MHx8fHwxNzYxNjc5ODc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pasta dish"
+    },
+    {
+      "id": "signature-dish-2",
+      "description": "A gourmet pizza",
+      "imageUrl": "https://images.unsplash.com/photo-1759311943662-5ff7fc6ee5c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxnb3VybWV0JTIwcGl6emF8ZW58MHx8fHwxNzYxNjg2OTU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gourmet pizza"
+    },
+    {
+      "id": "signature-dish-3",
+      "description": "A fresh salad",
+      "imageUrl": "https://images.unsplash.com/photo-1654458804670-2f4f26ab3154?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmcmVzaCUyMHNhbGFkfGVufDB8fHx8MTc2MTY3NTQyMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh salad"
+    },
+    {
+      "id": "signature-dish-4",
+      "description": "A decadent dessert",
+      "imageUrl": "https://images.unsplash.com/photo-1605807646983-377bc5a76493?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaG9jb2xhdGUlMjBjYWtlfGVufDB8fHx8MTc2MTY3OTg3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chocolate cake"
+    },
+    {
+      "id": "chef-profile",
+      "description": "Portrait of a professional chef",
+      "imageUrl": "https://images.unsplash.com/photo-1611657365907-1ca5d9799f59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaGVmJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYxNzQwMTgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chef portrait"
+    },
+    {
+      "id": "gallery-1",
+      "description": "A close up of a pizza.",
+      "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwaXp6YXxlbnwwfHx8fDE3NjE2ODY0ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pizza"
+    },
+    {
+      "id": "gallery-2",
+      "description": "A pasta dish.",
+      "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a45d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwYXN0YSUyMGRpc2h8ZW58MHx8fHwxNzYxNjc5ODc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pasta dish"
+    },
+    {
+      "id": "gallery-3",
+      "description": "A cocktail drink.",
+      "imageUrl": "https://images.unsplash.com/photo-1500217052183-bc01eee1a74e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb2NrdGFpbHxlbnwwfHx8fDE3NjE2NTcyNDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cocktail"
+    },
+    {
+      "id": "gallery-4",
+      "description": "People dining in the restaurant.",
+      "imageUrl": "https://images.unsplash.com/photo-1592861956120-e524fc739696?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZXN0YXVyYW50JTIwZGluaW5nfGVufDB8fHx8MTc2MTY1MDg4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "restaurant dining"
+    },
+    {
+      "id": "gallery-5",
+      "description": "A dessert.",
+      "imageUrl": "https://images.unsplash.com/photo-1476887334197-56adbf254e1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkZXNzZXJ0fGVufDB8fHx8MTc2MTY1MzIxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dessert"
+    },
+    {
+      "id": "gallery-6",
+      "description": "Exterior of the restaurant at night.",
+      "imageUrl": "https://images.unsplash.com/photo-1553365857-9cc1a715084f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxyZXN0YXVyYW50JTIwZXh0ZXJpb3J8ZW58MHx8fHwxNzYxNjUwODg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "restaurant exterior"
+    }
+  ]
 }
